@@ -1,0 +1,95 @@
+ @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+ body {
+      font-family: 'Inter', sans-serif;
+      background-color: #f3f4f6;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 1rem;
+ }
+
+ .password-card {
+      max-width: 48rem;
+      margin: 0 auto;
+      padding: 2rem;
+      background-color: #fff;
+      border-radius: 0.5rem;
+      box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+      text-align: center;
+      width: 100%;
+ }
+
+ .main-title {
+      font-size: 2.25rem;
+      font-weight: 800;
+      line-height: 1.25;
+      letter-spacing: -0.025em;
+      color: #1f2937;
+ }
+
+ .password-field-container {
+      margin-top: 2rem;
+      position: relative;
+      display: flex;
+      align-items: center;
+      background-color: #f3f4f6;
+      border-radius: 0.75rem;
+      padding: 1rem;
+      box-shadow: inset 0 2px 4px 0 rgba(0, 0, 0, 0.06);
+ }
+
+ #password-display {
+      flex-grow: 1;
+      font-family: monospace;
+      font-size: 1.125rem;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      padding-right: 4rem;
+ }
+
+ .password-actions {
+      position: absolute;
+      right: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+ }
+
+ .action-button {
+      padding: 0.5rem;
+      transition-property: color;
+      transition-duration: 200ms;
+      border: none;
+      cursor: pointer;
+ }
+
+
+ #message-box {
+      margin-top: 1rem;
+      text-align: center;
+      font-size: 0.875rem;
+      font-weight: 600;
+      opacity: 0;
+      transition: opacity 300ms ease-in-out;
+ }
+
+ @media (min-width: 640px) {
+      .main-title {
+           font-size: 3rem;
+      }
+ }
+
+ .subtitle {
+      margin-top: 1rem;
+      font-size: 1rem;
+      color: #4b5563;
+ }
+
+ @media (min-width: 640px) {
+      .subtitle {
+           font-size: 1.125rem;
+      }
+ }
